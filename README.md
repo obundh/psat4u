@@ -44,7 +44,7 @@ PSAT4U는 수험생이 이동 중이거나 쉬는 시간에 짧게 PSAT 감각�
 
 | 홈 루틴 | 일일훈련 선택 | 유형별 훈련 |
 | --- | --- | --- |
-| <img src="docs/screenshots/01-home-routine.png" width="230" alt="홈 루틴 화면" /> | <img src="docs/screenshots/02-daily-course-builder.png" width="230" alt="일일훈련 유형 선택 화면" /> | <img src="docs/screenshots/03-training-types.png" width="230" alt="유형별 훈련 화면" /> |
+| <img src="docs/screenshots/01-home-routine.png" width="230" alt="홈 루틴 화면" /> | <img src="docs/screenshots/02-daily-course-builder.png" width="230" alt="일일훈련 선택 화면" /> | <img src="docs/screenshots/03-training-types.png" width="230" alt="유형별 훈련 화면" /> |
 
 | 풀이 찾기 | 오답노트 | 설정/고지 |
 | --- | --- | --- |
@@ -81,7 +81,6 @@ npx cap sync android
 
 ## 라이선스와 고지
 
-오픈소스 의존성 및 배포 관련 고지는 아래 문서를 확인하세요.
-
-- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-- [DISTRIBUTION_NOTICE.md](DISTRIBUTION_NOTICE.md)
+- 자체 소스 코드: [MIT License](LICENSE)
+- 오픈소스 의존성: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+- 배포 조건과 비공식 앱 고지: [DISTRIBUTION_NOTICE.md](DISTRIBUTION_NOTICE.md)
